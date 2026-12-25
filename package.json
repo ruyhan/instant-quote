@@ -1,0 +1,21 @@
+{
+  "name": "instant-quote",
+  "version": "1.0.0",
+  "description": "An instant quote form for service business websites. One tag, one JSON config, any site.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Ruyhanur Rahaman (https://ruyhan.com)",
+  "homepage": "https://ruyhan.github.io/instant-quote/",
+  "scripts": {
+    "dev": "vite demo",
+    "build": "vite build -c vite.widget.config.js && vite build demo",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@fontsource-variable/archivo": "^6.0.0",
+    "@vitejs/plugin-vue": "^6.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2",
+    "vue": "^3.5.48"
+  }
+}
